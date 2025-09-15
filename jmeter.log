@@ -1,0 +1,22 @@
+2024-05-20 01:49:59,450 INFO o.a.j.u.JMeterUtils: Setting Locale to en_US
+2024-05-20 01:49:59,468 INFO o.a.j.JMeter: Loading user properties from: /jmeter/apache-jmeter-5.6.3/bin/user.properties
+2024-05-20 01:49:59,469 INFO o.a.j.JMeter: Loading system properties from: /jmeter/apache-jmeter-5.6.3/bin/system.properties
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: Version 5.6.3
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: java.version=21.0.2
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: os.name=Linux
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: os.arch=amd64
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: os.version=6.5.0-1015-aws
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: file.encoding=UTF-8
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: java.awt.headless=null
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: Max memory     =1025507328
+2024-05-20 01:49:59,474 INFO o.a.j.JMeter: Available Processors =2
+2024-05-20 01:49:59,482 INFO o.a.j.JMeter: Default Locale=English (United States)
+2024-05-20 01:49:59,482 INFO o.a.j.JMeter: JMeter  Locale=English (United States)
+2024-05-20 01:49:59,482 INFO o.a.j.JMeter: JMeterHome=/jmeter/apache-jmeter-5.6.3
+2024-05-20 01:49:59,482 INFO o.a.j.JMeter: user.dir  =/home/coder/coursera/workspace-cy/node-express-sequelize-nextjs-realworld-example-app
+2024-05-20 01:49:59,482 INFO o.a.j.JMeter: PWD       =/home/coder/coursera/workspace-cy/node-express-sequelize-nextjs-realworld-example-app
+2024-05-20 01:49:59,483 INFO o.a.j.JMeter: IP: 172.18.0.51 Name: 2e9f5beee1de FullName: 2e9f5beee1de
+2024-05-20 01:49:59,495 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2024-05-20 01:49:59,701 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
